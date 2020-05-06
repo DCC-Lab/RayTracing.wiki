@@ -1,4 +1,5 @@
-Welcome to the RayTracing wiki!
+Welcome to the RayTracing Tutorial Project
+==========================================
 
 * Before anything, read the project [README](https://github.com/DCC-Lab/RayTracing/) to get started.
 * The list of things to do (called *Issues*) are [here](https://github.com/DCC-Lab/RayTracing/issues).
