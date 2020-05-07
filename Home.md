@@ -3,6 +3,7 @@ Welcome to the RayTracing Tutorial Project
 
 * Before anything, read the project [README](https://github.com/DCC-Lab/RayTracing/) to get started.
 * The list of things to do (called *Issues*) are [here](https://github.com/DCC-Lab/RayTracing/issues).
+* You may want to look at issue and "adopt" an issue by assigning it to yourself.
 * The KanBan board tracking everything To Do/In Progress/Done is [here](https://github.com/DCC-Lab/RayTracing/projects/1).
 
 
