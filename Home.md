@@ -1,10 +1,9 @@
 Welcome to the RayTracing Tutorial Project
 ==========================================
 
-* Before anything, read the project [README](https://github.com/DCC-Lab/RayTracing/) to get started.
-* The list of things to do (called *Issues*) are [here](https://github.com/DCC-Lab/RayTracing/issues).
-* You may want to look at issue and "adopt" an issue by assigning it to yourself.
-* The KanBan board tracking everything To Do/In Progress/Done is [here](https://github.com/DCC-Lab/RayTracing/projects/1).
+* Before anything, read the project [README](https://github.com/DCC-Lab/RayTracing/) to get started and understand what this Python module is all about and what ray tracing is.
+* The list of things to do (called *Issues*) are [here](https://github.com/DCC-Lab/RayTracing/issues). If they are not assigned to anyone, you can take them by assigning them to you.
+* The KanBan board tracking everything To Do/In Progress/Done is [here](https://github.com/DCC-Lab/RayTracing/projects/1). Things move along from left to right.  Things to do can be issues or other things not on GitHub
 
 
 1. To get started on writing, read [HOWTO modify the article file](https://github.com/DCC-Lab/RayTracing/wiki/HOWTO-modify-article.md).
