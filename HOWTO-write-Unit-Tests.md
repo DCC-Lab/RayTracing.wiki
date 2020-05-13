@@ -1,6 +1,6 @@
 The template is the following:
 
-```
+```python
 import unittest
 import env  # modifies path
 from raytracing import *
