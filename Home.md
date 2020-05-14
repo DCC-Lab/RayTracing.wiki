@@ -16,7 +16,7 @@ Welcome to the RayTracing Tutorial Project
    3. Readability of the code is essential: docstring for each function, proper capitalization. Read [HOWTO Coding Style Guide](https://github.com/DCC-Lab/Documentation/blob/master/HOWTO/HOWTO-CodingStyle.md)
    4. Any changes where you fix a given function that does not work properly will probably be accepted quickly.
    5. Any changes where you propose a new algorithm will be reviewed carefully. Remember, speed is not the key design goal: readability and usability are.
-   6. **Any changes that changes the API (i.e. if you change a function name or the number of arguments) without backward compatibility is not accepted unless you provide strong (and good) arguments.**. We do no program only for us: people have been using the code for some time now.
+   6. **Any changes to the API (i.e. if you change a function name or the number of arguments) without backward compatibility is not accepted unless you provide strong (and good) arguments**. We do no program only for us: people have been using the code for some time now.
    7. Proper capitalization is important. Function and variable names are very important.
    8. Create a Pull request when done.  Assign reviewers: D. Côté + others if you want feedback from others.
    9. Only D. Côté can merge the pull requests.
