@@ -10,10 +10,10 @@ Welcome to the RayTracing Tutorial Project
    2. Propose a quick outline
    3. Keep your iterations short: it is frustrating for you if you must rewrite or delete large sections
    4. Sometimes, finding the right word for a sentence can take 30 minutes.  That is normal.
-2. To get started on coding, read [HOWTO-Code on GitHub](https://github.com/dccote/Enseignement/blob/master/HOWTO/HOWTO-GitHub.md) and [HOWTO Coding Style Guide](https://github.com/DCC-Lab/Documentation/blob/master/HOWTO/HOWTO-CodingStyle.md).
+2. To get started on coding, read [HOWTO-Code on GitHub](https://github.com/dccote/Enseignement/blob/master/HOWTO/HOWTO-GitHub.md).
    1. You can adopt any issue, as long as you own it properly: go through, fix it, call for help if needed.
    2. Always create a branch to work.
-   3. Readability of the code is essential: docstring for each function, proper capitalization.
+   3. Readability of the code is essential: docstring for each function, proper capitalization. Read [HOWTO Coding Style Guide](https://github.com/DCC-Lab/Documentation/blob/master/HOWTO/HOWTO-CodingStyle.md)
    4. Any changes where you fix a given function that does not work properly will probably be accepted quickly.
    5. Any changes where you propose a new algorithm will be reviewed carefully. Remember, speed is not the key design goal: readability and usability are.
    6. **Any changes that changes the API (i.e. if you change a function name or the number of arguments) without backward compatibility is not accepted unless you provide strong (and good) arguments.**. We do no program only for us: people have been using the code for some time now.
