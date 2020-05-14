@@ -21,4 +21,4 @@ Welcome to the RayTracing Tutorial Project
    7. Proper capitalization is important. Function and variable names are very important.
 3. To get started on writing tests, read [HOWTO Write Unit Tests](https://github.com/DCC-Lab/RayTracing/wiki/HOWTO-write-Unit-Tests)
    1. We aim for 90% coverage with the tests.
-   2.  You find a bug? Create a test that illustrates it, then create an Issue.  Then go to 1.
+   2.  You find a bug? Create a test that illustrates it, then create an Issue.  Then go to 2.
