@@ -13,6 +13,8 @@ Welcome to the RayTracing Tutorial Project
 2. To get started on coding, read [HOWTO-Code on GitHub](https://github.com/dccote/Enseignement/blob/master/HOWTO/HOWTO-GitHub.md).
    1. You can adopt any issue, as long as you own it properly: go through, fix it, call for help if needed.
    2. Always create a branch to work.  Start from *master* or a sub-branch if you are working on a specific detail that has not been merged yet into master.
+   3. Very now and then, `Fetch` in the GitHub application to get changes to get your branch up to date
+   3. Every day, click `Update from Master` in the GitHub application to pull important changes that were accepted major changes  
    3. Readability of the code is essential: docstring for each function, proper capitalization. Read [HOWTO Coding Style Guide](https://github.com/DCC-Lab/Documentation/blob/master/HOWTO/HOWTO-CodingStyle.md)
    4. Any changes where you fix a given function that does not work properly will probably be accepted quickly.
    5. Any changes where you propose a new algorithm will be reviewed carefully. Remember, speed is not the key design goal: readability and usability are.
