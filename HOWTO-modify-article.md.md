@@ -1,8 +1,6 @@
-For the article file, we work similar to code modifications on Github, that is:
+
+For the article, we work a LaTeX on Overleaf:
 
 1. First, discuss with others (and Daniel) what section you plan to work on
-2. Create a branch from the `tutorial-article` branch
-2. Modify the text, commit, modify, iterate, push only in the section you were assigned.
-3. Create a Pull Request
-4. Daniel reviews (or someone else at some point), many people may also comment: the process Is public.
-5. Daniel accepts or not the changes and merges them in the `tutorial-branch`
+2. Go to https://www.overleaf.com/project/5ec574fe1931dc0001a2fc27
+3. Modify the text
