@@ -5,7 +5,7 @@ Welcome to the RayTracing Tutorial Project
 * The list of things to do (called *Issues*) are [here](https://github.com/DCC-Lab/RayTracing/issues). If they are not assigned to anyone, you can take them by assigning them to you.
 * The KanBan board tracking everything To Do/In Progress/Done is [here](https://github.com/DCC-Lab/RayTracing/projects/1). Things move along from left to right.  Things to do can be issues or other things not on GitHub
 
-1. To get started on writing, read [HOWTO modify the article file](https://github.com/DCC-Lab/RayTracing/wiki/HOWTO-modify-article.md).
+1. To get started on writing, read [HOWTO modify the article file](https://github.com/DCC-Lab/RayTracing/wiki/HOWTO-modify-article.md). The article is on [Overleaf](https://www.overleaf.com/6413942255zhhcsmztrbsp)
    1. Start by discussing with Daniel a section you want to work on
    2. Propose a quick outline
    3. Keep your iterations short: it is frustrating for you if you must rewrite or delete large sections
