@@ -1,11 +1,10 @@
-Welcome to the RayTracing Tutorial Project
+Welcome to the RayTracing Project
 ==========================================
 
 * Before anything, read the project [README](https://github.com/DCC-Lab/RayTracing/) to get started and understand what this Python module is all about and what ray tracing is.
 * The list of things to do (called *Issues*) are [here](https://github.com/DCC-Lab/RayTracing/issues). If they are not assigned to anyone, you can take them by assigning them to you.
-* The KanBan board tracking everything To Do/In Progress/Done is [here](https://github.com/DCC-Lab/RayTracing/projects/1). Things move along from left to right.  Things to do can be issues or other things not on GitHub
 
-2. To get started on coding, read [HOWTO-Code on GitHub](https://github.com/dccote/Enseignement/blob/master/HOWTO/HOWTO-GitHub.md).
+1. To get started on coding, read [HOWTO-Code on GitHub](https://github.com/dccote/Enseignement/blob/master/HOWTO/HOWTO-GitHub.md).
    1. You can adopt any issue, as long as you own it properly: go through, fix it, call for help if needed.
    2. Always create a branch to work.  Start from *master* or a sub-branch if you are working on a specific detail that has not been merged yet into master.
    3. Very now and then, `Fetch` in the GitHub application to get changes to get your branch up to date
@@ -21,6 +20,6 @@ Welcome to the RayTracing Tutorial Project
    13. Upon review and merge, the branch will be deleted on the server.
    14. If the branch is deleted on the server, your copy of the branch on your computer will appear as "Publish to GitHub" in the GitHub Desktop application.  You must delete it.
 
-3. To get started on writing tests, read [HOWTO Write Unit Tests](https://github.com/DCC-Lab/RayTracing/wiki/HOWTO-write-Unit-Tests)
+2. To get started on writing tests, read [HOWTO Write Unit Tests](https://github.com/DCC-Lab/RayTracing/wiki/HOWTO-write-Unit-Tests)
    1. We aim for 90% coverage with the tests.
    2.  You find a bug? Create a test that illustrates it, then create an Issue.  Then go to 2.
