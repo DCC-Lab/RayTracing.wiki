@@ -15,8 +15,8 @@ Welcome to the RayTracing Project
    8. Any changes where you propose a new algorithm will be reviewed carefully. Remember, speed is not the key design goal: readability and usability are.
    9. **Any changes to the API (i.e. if you change a function name or the number of arguments) without backward compatibility is not accepted unless you provide strong (and good) arguments**. We do no program only for us: people have been using the code for some time now.
    10. Proper capitalization is important. Function and variable names are very important.
-   11. Create a Pull request when done.  Assign reviewers: D. Côté + others if you want feedback from others.
-   12. Only D. Côté can merge the pull requests.
+   11. Create a Pull request when done.  Assign reviewers: D.C. Côté + others if you want feedback from others.
+   12. Only D.C. Côté can merge the pull requests.
    13. Upon review and merge, the branch will be deleted on the server.
    14. If the branch is deleted on the server, your copy of the branch on your computer will appear as "Publish to GitHub" in the GitHub Desktop application.  You must delete it.
 
