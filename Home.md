@@ -1,4 +1,4 @@
-Welcome to the RayTracing Project
+Welcome to the RayTracing Project : Coding
 ==========================================
 
 * Before anything, read the project [README](https://github.com/DCC-Lab/RayTracing/) to get started and understand what this Python module is all about and what ray tracing is.
