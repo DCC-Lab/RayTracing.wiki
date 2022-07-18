@@ -7,9 +7,12 @@ Welcome to the RayTracing Project : Coding
 1. To get started on coding, read [HOWTO-Code on GitHub](https://github.com/dccote/Enseignement/blob/master/HOWTO/HOWTO-GitHub.md).
    1. You can adopt any issue, as long as you own it properly: go through, fix it, call for help if needed.
    2. Always create a branch to work.  Start from *master* or a sub-branch if you are working on a specific detail that has not been merged yet into master.
-   3. Very now and then, `Fetch` in the GitHub application to get changes to get your branch up to date
+   3. Often `Fetch` in the GitHub application to get changes to get your branch up to date
    4. Every day, click `Update from Master` in the GitHub application to pull important changes that were accepted major changes  
    5. Readability of the code is essential: docstring for each function, proper capitalization. Read [HOWTO Coding Style Guide](https://github.com/DCC-Lab/Documentation/blob/master/HOWTO/HOWTO-CodingStyle.md)
+      5.1 Yes we use `camelCase`.
+         5.1.1 No it is not negotiable.
+            5.1.1.1 Yes D.C.Côté knows it is not Python-like.
    6. For proper testing, you must run from the `Raytracing` directory, so that when you call "import raytracing", it takes your own local copy, not another copy elsewhere on your computer.
    7. Any changes where you fix a given function that does not work properly will probably be accepted quickly.
    8. Any changes where you propose a new algorithm will be reviewed carefully. Remember, speed is not the key design goal: readability and usability are.
